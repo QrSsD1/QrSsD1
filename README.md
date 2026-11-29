@@ -6,7 +6,7 @@ Ich entwickle eigene IT-Projekte rund um lokale KI und Automatisierung. Ich such
 
 ### [ORVEN – Arbeitsbereich für lokale KI](https://github.com/QrSsD1/orven)
 
-Ein persönliches Entwicklungsprojekt für eine Chat-Oberfläche mit lokal ausgeführten Sprachmodellen. Ich beschäftige mich dabei mit der Einbindung lokaler Modelle, der Gestaltung der Oberfläche und dem modularen Aufbau der Anwendung. Die Projektbeschreibung ist öffentlich verfügbar.
+Ein persönliches Entwicklungsprojekt für eine Chat-Oberfläche mit lokal ausgeführten Sprachmodellen. Ich beschäftige mich dabei mit der Einbindung lokaler Modelle, der Gestaltung der Oberfläche und dem modularen Aufbau der Anwendung. Die öffentliche Arbeitsprobe zeigt den Chat mit fiktiven Beispielantworten. [Browser-Demo öffnen](https://qrssd1.github.io/orven/demo.html)
 
 ### Discord-Bot für Serverabläufe
 
