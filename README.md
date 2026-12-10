@@ -1,4 +1,4 @@
-# Jakub Frejlich
+# Jakub 
 
 Ich entwickle eigene IT-Projekte rund um lokale KI und Automatisierung. Ich suche eine **Teilzeitstelle in der IT**, gerne remote oder im Raum Wolfsburg. Besonders interessieren mich interne Softwaretools, Prozessautomatisierung und technischer Support.
 
